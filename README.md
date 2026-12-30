@@ -1,19 +1,12 @@
-# Python & Jupyter Notebook Learning Portfolio
+# Python & Jupyter Notebook
 
-A collection of Python programming exercises organized by course and topic.
+Hands-on Python programming exercises organized as interactive notebooks.
 
-| Folder | Topics |
+| Course | Topics |
 | --- | --- |
-| [Course 1](Course%201/) | Jupyter notebooks, variables, data types and object-oriented programming. |
-| [Course 2](Course%202/) | Functions, comparisons, conditional statements and code organization. |
-| [Course 3](Course%203/) | Loops, ranges, strings, formatting and slicing. |
-| [Course 4](Course%204/) | Lists, tuples and iteration. |
-| [misc](misc/) | Additional practice. |
+| [Course 1](Course%201/) | Variables, data types and object-oriented programming |
+| [Course 2](Course%202/) | Functions, conditions and code organization |
+| [Course 3](Course%203/) | Loops, strings and formatting |
+| [Course 4](Course%204/) | Lists, tuples and iteration |
 
-## Getting started
-
-Open the individual `.ipynb` files in JupyterLab, Jupyter Notebook, or an IDE with notebook support. Select a Python kernel and run cells in order; check each notebook for additional dependencies.
-
-## Scope
-
-These notebooks document foundational programming practice and learning. They are not presented as validated engineering results or a production software package.
+Open the notebooks in JupyterLab or an IDE with Python notebook support.
